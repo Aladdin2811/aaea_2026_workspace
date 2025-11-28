@@ -32,7 +32,7 @@ const AppBar = styled(MuiAppBar, {
     duration: theme.transitions.duration.leavingScreen,
   }),
   ...(open && {
-    marginLeft: drawerWidth,
+    marginRight: drawerWidth,
     width: `calc(100% - ${drawerWidth}px)`,
     transition: theme.transitions.create(["width", "margin"], {
       easing: theme.transitions.easing.sharp,
@@ -103,18 +103,6 @@ const TopBar = ({ open, handleDrawerOpen, setMode }) => {
           <MenuIcon />
         </IconButton>
 
-        <Search>
-          <SearchIconWrapper>
-            <SearchIcon />
-          </SearchIconWrapper>
-          <StyledInputBase
-            placeholder="Search…"
-            inputProps={{ "aria-label": "search" }}
-          />
-        </Search>
-
-        <Box flexGrow={1} />
-
         <Stack direction={"row"}>
           {theme.palette.mode === "light" ? (
             <IconButton
@@ -160,6 +148,18 @@ const TopBar = ({ open, handleDrawerOpen, setMode }) => {
             <Person2OutlinedIcon />
           </IconButton>
         </Stack>
+
+        {/* <Box flexGrow={1} />
+
+        <Search>
+          <SearchIconWrapper>
+            <SearchIcon />
+          </SearchIconWrapper>
+          <StyledInputBase
+            placeholder="Search…"
+            inputProps={{ "aria-label": "search" }}
+          />
+        </Search> */}
       </Toolbar>
     </AppBar>
   );

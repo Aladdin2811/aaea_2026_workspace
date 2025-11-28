@@ -116,8 +116,8 @@ const SideBar = ({ open, handleDrawerClose }) => {
   const navigate = useNavigate();
   const theme = useTheme();
   return (
-    <Drawer variant="permanent" open={open}>
-      <DrawerHeader>
+    <Drawer variant="permanent" open={open} anchor="right">
+      <DrawerHeader >
         <IconButton onClick={handleDrawerClose}>
           {theme.direction === "rtl" ? (
             <ChevronRightIcon />
@@ -137,7 +137,7 @@ const SideBar = ({ open, handleDrawerClose }) => {
           transition: "0.25s",
         }}
         alt="AAEA"
-        src="public/logo-AAEA.png"
+        src="/logo-AAEA.png"
       />
       <Typography
         align="center"

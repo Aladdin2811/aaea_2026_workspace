@@ -14,18 +14,11 @@ const FAQ = () => {
     setExpanded(isExpanded ? panel : false);
   };
   return (
-<Box>
-  
+    <Box>
       <Header title="FAQ" subTitle="Frequently Asked Questions Page" />
-  
+
       <Stack direction={"column"} gap={2}>
-  
-      
-      
-      
-      
-      
-        <Accordion defaultExpanded onChange={handleChange("panel1")}>
+        <Accordion onChange={handleChange("panel1")}>
           <AccordionSummary
             expandIcon={<ExpandMoreIcon />}
             aria-controls="panel1bh-content"
@@ -40,12 +33,12 @@ const FAQ = () => {
           </AccordionSummary>
           <AccordionDetails>
             <Typography>
-              Nulla facilisi. Phasellus sollicitudin nulla et quam mattis feugiat.
-              Aliquam eget maximus est, id dignissim quam.
+              Nulla facilisi. Phasellus sollicitudin nulla et quam mattis
+              feugiat. Aliquam eget maximus est, id dignissim quam.
             </Typography>
           </AccordionDetails>
         </Accordion>
-  
+
         <Accordion
           // @ts-ignore
           expanded={expanded === "panel2"}
@@ -114,11 +107,11 @@ const FAQ = () => {
             </Typography>
           </AccordionDetails>
         </Accordion>
-  
+
         <Accordion
           // @ts-ignore
-          expanded={expanded === "panel1"}
-          onChange={handleChange("panel1")}
+          expanded={expanded === "panel5"}
+          onChange={handleChange("panel5")}
         >
           <AccordionSummary
             expandIcon={<ExpandMoreIcon />}
@@ -134,12 +127,12 @@ const FAQ = () => {
           </AccordionSummary>
           <AccordionDetails>
             <Typography>
-              Nulla facilisi. Phasellus sollicitudin nulla et quam mattis feugiat.
-              Aliquam eget maximus est, id dignissim quam.
+              Nulla facilisi. Phasellus sollicitudin nulla et quam mattis
+              feugiat. Aliquam eget maximus est, id dignissim quam.
             </Typography>
           </AccordionDetails>
         </Accordion>
-  
+
         <Accordion
           // @ts-ignore
           expanded={expanded === "panel2"}
@@ -188,7 +181,7 @@ const FAQ = () => {
           </AccordionDetails>
         </Accordion>
       </Stack>
-</Box>
+    </Box>
   );
 };
 

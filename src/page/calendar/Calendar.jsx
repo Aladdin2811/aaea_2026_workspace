@@ -32,12 +32,12 @@ function renderSidebarEvent(event) {
 }
 
 const Calendar = () => {
-  const [weekendsVisible, setweekendsVisible] = useState(true);
+  // const [weekendsVisible, setweekendsVisible] = useState(true);
   const [currentEvents, setcurrentEvents] = useState([]);
 
-  const handleWeekendsToggle = () => {
-    setweekendsVisible(!weekendsVisible);
-  };
+  // const handleWeekendsToggle = () => {
+  //   setweekendsVisible(!weekendsVisible);
+  // };
 
   let eventGuid = 0;
   function createEventId() {
@@ -78,12 +78,10 @@ const Calendar = () => {
   return (
     <Stack direction={"row"}>
       <Paper className="demo-app-sidebar">
-         
-       
-       
-          <h2 style={{ textAlign: "center" }}>All Events ({currentEvents.length})</h2>
-          <ul>{currentEvents.map(renderSidebarEvent)}</ul>
-         
+        <h2 style={{ textAlign: "center" }}>
+          All Events ({currentEvents.length})
+        </h2>
+        <ul>{currentEvents.map(renderSidebarEvent)}</ul>
       </Paper>
 
       <div className="demo-app-main">
@@ -99,7 +97,7 @@ const Calendar = () => {
           selectable={true}
           selectMirror={true}
           dayMaxEvents={true}
-          weekends={weekendsVisible}
+          // weekends={weekendsVisible}
           // initialEvents={INITIAL_EVENTS} // alternatively, use the `events` setting to fetch from a feed
           select={handleDateSelect}
           eventContent={renderEventContent} // custom render function

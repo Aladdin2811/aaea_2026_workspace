@@ -1,5 +1,5 @@
-import { amber, deepOrange,  } from "@mui/material/colors";
-import { grey } from "@mui/material/colors";
+import { deepOrange } from "@mui/material/colors";
+import { blueGrey } from "@mui/material/colors";
 
 export const getDesignTokens = (mode) => ({
   palette: {
@@ -7,11 +7,11 @@ export const getDesignTokens = (mode) => ({
     ...(mode === "light"
       ? {
           // palette values for light mode
-          primary: amber,
-          divider: amber[200],
-          text:{
-            primary: grey[900],
-            secondary:grey[800],
+          primary: blueGrey,
+          divider: blueGrey[200],
+          text: {
+            primary: blueGrey[900],
+            secondary: blueGrey[800],
           },
         }
       : {
@@ -19,12 +19,12 @@ export const getDesignTokens = (mode) => ({
           primary: deepOrange,
           divider: deepOrange[700],
           background: {
-            default: deepOrange[900],
-            paper: deepOrange[900],
+            default: blueGrey[900],
+            paper: blueGrey[900],
           },
-          text:{
-            primary: '#fff',
-            secondary: grey[500],
+          text: {
+            primary: "#fff",
+            secondary: blueGrey[500],
           },
         }),
   },

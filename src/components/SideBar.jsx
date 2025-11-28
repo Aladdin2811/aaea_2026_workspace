@@ -79,8 +79,9 @@ const DrawerHeader = styled("div")(({ theme }) => ({
 }));
 
 const Array1 = [
-  { text: "Dashboard", icon: <HomeOutlinedIcon />, path: "/" },
-  { text: "Manage Team", icon: <PeopleOutlinedIcon />, path: "/team" },
+  { text: "Home", icon: <HomeOutlinedIcon />, path: "/" },
+  { text: "Dashboard", icon: <HomeOutlinedIcon />, path: "/dashboard" },
+  { text: "الشؤون المالية", icon: <PeopleOutlinedIcon />, path: "/team" },
   {
     text: "Contacts Information",
     icon: <ContactsOutlinedIcon />,
@@ -132,15 +133,15 @@ const SideBar = ({ open, handleDrawerClose }) => {
           width: open ? 88 : 44,
           height: open ? 88 : 44,
           my: 1,
-          border: "2px solid grey",
+          // border: "2px solid grey",
           transition: "0.25s",
         }}
         alt="AAEA"
-        src="/aaea_logo.png"
+        src="public/logo-AAEA.png"
       />
       <Typography
         align="center"
-        sx={{ fontSize: open ? 17 : 0, transition: "0.25s" }}
+        sx={{ fontSize: open ? 18 : 0, fontWeight: 600, transition: "0.25s" }}
       >
         الهيئة العربية للطاقة الذرية
       </Typography>
@@ -148,6 +149,7 @@ const SideBar = ({ open, handleDrawerClose }) => {
         align="center"
         sx={{
           fontSize: open ? 15 : 0,
+          fontWeight: 600,
           transition: "0.25s",
           color: theme.palette.info.main,
         }}
